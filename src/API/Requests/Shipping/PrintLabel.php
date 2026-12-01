@@ -81,7 +81,7 @@ class PrintLabel extends ShippingAbstract implements Normalize
      * @param string $productGroup
      * @return PrintLabel
      */
-    public function setProductGroup(string $productGroup = null): PrintLabel
+    public function setProductGroup(?string $productGroup = null): PrintLabel
     {
         $this->productGroup = $productGroup;
         return $this;
@@ -99,7 +99,7 @@ class PrintLabel extends ShippingAbstract implements Normalize
      * @param string $originEntity
      * @return PrintLabel
      */
-    public function setOriginEntity(string $originEntity = null): PrintLabel
+    public function setOriginEntity(?string $originEntity = null): PrintLabel
     {
         $this->originEntity = $originEntity;
         return $this;
