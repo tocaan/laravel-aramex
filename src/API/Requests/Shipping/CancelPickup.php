@@ -70,7 +70,7 @@ class CancelPickup extends ShippingAbstract implements Normalize
      * @param string $comments
      * @return CancelPickup
      */
-    public function setComments(string $comments = null): CancelPickup
+    public function setComments(?string $comments = null): CancelPickup
     {
         $this->comments = $comments;
         return $this;

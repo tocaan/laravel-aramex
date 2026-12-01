@@ -57,7 +57,7 @@ class TrackShipments extends API implements Normalize
      * @param bool $getLastTrackingUpdateOnly
      * @return TrackShipments
      */
-    public function setGetLastTrackingUpdateOnly(bool $getLastTrackingUpdateOnly = null): TrackShipments
+    public function setGetLastTrackingUpdateOnly(?bool $getLastTrackingUpdateOnly = null): TrackShipments
     {
         $this->getLastTrackingUpdateOnly = $getLastTrackingUpdateOnly;
         return $this;

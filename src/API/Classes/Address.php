@@ -64,7 +64,7 @@ class Address implements Normalize
      * @param string $line2
      * @return $this
      */
-    public function setLine2(string $line2 = null)
+    public function setLine2(?string $line2 = null)
     {
         $this->line2 = $line2;
         return $this;
@@ -84,7 +84,7 @@ class Address implements Normalize
      * @param string $line3
      * @return $this
      */
-    public function setLine3(string $line3 = null)
+    public function setLine3(?string $line3 = null)
     {
         $this->line3 = $line3;
         return $this;
@@ -128,7 +128,7 @@ class Address implements Normalize
      * @param string $stateOrProvinceCode
      * @return $this
      */
-    public function setStateOrProvinceCode(string $stateOrProvinceCode = null)
+    public function setStateOrProvinceCode(?string $stateOrProvinceCode = null)
     {
         $this->stateOrProvinceCode = $stateOrProvinceCode;
         return $this;
@@ -149,7 +149,7 @@ class Address implements Normalize
      * @param string $postCode
      * @return $this
      */
-    public function setPostCode(string $postCode = null)
+    public function setPostCode(?string $postCode = null)
     {
         $this->postCode = $postCode;
         return $this;
@@ -223,7 +223,7 @@ class Address implements Normalize
      * @param string|null $buildingNumber
      * @return $this
      */
-    public function setBuildingNumber(string $buildingNumber = null)
+    public function setBuildingNumber(?string $buildingNumber = null)
     {
         $this->buildingNumber = $buildingNumber;
         return $this;
@@ -241,7 +241,7 @@ class Address implements Normalize
      * @param string|null $buildingName
      * @return $this
      */
-    public function setBuildingName(string $buildingName = null)
+    public function setBuildingName(?string $buildingName = null)
     {
         $this->buildingName = $buildingName;
         return $this;
@@ -259,7 +259,7 @@ class Address implements Normalize
      * @param int|null $floor
      * @return $this
      */
-    public function setFloor(int $floor = null)
+    public function setFloor(?int $floor = null)
     {
         $this->floor = $floor;
         return $this;
@@ -278,7 +278,7 @@ class Address implements Normalize
      * @param string|null $apartment
      * @return $this
      */
-    public function setApartment(string $apartment = null)
+    public function setApartment(?string $apartment = null)
     {
         $this->apartment = $apartment;
         return $this;
@@ -296,7 +296,7 @@ class Address implements Normalize
      * @param string $poBox
      * @return $this
      */
-    public function setPoBox(string $poBox = null)
+    public function setPoBox(?string $poBox = null)
     {
         $this->poBox = $poBox;
         return $this;
@@ -314,7 +314,7 @@ class Address implements Normalize
      * @param string $description
      * @return $this
      */
-    public function setDescription(string $description = null)
+    public function setDescription(?string $description = null)
     {
         $this->description = $description;
         return $this;
